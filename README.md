@@ -233,27 +233,18 @@ hand-rolled HTTP/JSON parser.
 
 ## License
 
-**SDSA Fair-Source v1.0** — Revenue-Bound Commercial Trigger
+Source-available under [LICENSE.md](LICENSE.md): the PolyForm Small Business License 1.0.0 with
+the licensor's additional permissions. The same license covers all emerging.systems projects.
 
-| Component | License | Terms |
-|-----------|---------|-------|
-| `sdsa-infer` (HTTP server) | Fair-Source v1 | Free below $3M annual revenue |
-| `sdsa-coprocessor` (compute engine) | Fair-Source v1 | Free below $3M annual revenue |
-| `sdsa-tensor-store` (compression) | Fair-Source v1 | Free below $3M annual revenue |
-| `libsdsa-core` (dedup, CDC, SIMD) | Apache-2.0 | Free for all uses, forever |
-| `libsdsa-crypto` (AEAD, KDF) | Apache-2.0 | Free for all uses, forever |
+- **Free for individuals and for companies under the revenue threshold** (1,000,000 USD in 2019
+  dollars, adjusted for inflation; no headcount limit).
+- **Free for educational use by anyone, whatever their revenue:** teaching and learning,
+  instruction at schools, universities and other institutions, and academic or non-commercial
+  research.
+- **Above the threshold, a commercial license is required:** 1% of attributable revenue, capped
+  at 1,000,000 USD a year. See [COMMERCIAL.md](COMMERCIAL.md).
 
-**Two-Gate Trigger:** A commercial license is required ONLY when BOTH:
-1. **Gate A** — Production use (not evaluation, development, testing,
-   benchmarking, academic research, personal/hobby/homelab)
-2. **Gate B** — Total annual gross revenue ≥ $3,000,000 USD
-
-Safe-harbor uses are always free regardless of entity size. Production
-use by entities under $3M is also free. The obligation never lands on
-an individual, hobbyist, researcher, or small company.
-
-See `LICENSE` for the complete legal text including 90-day grace period,
-perpetual tier, trademark clause, and component breakdown.
+Versions up to commit `38371da` (2026-07-15) were released under the SDSA Fair-Source License v1.0, with `libsdsa-core` and `libsdsa-crypto` under the Apache License 2.0, and those copies remain under those terms.
 
 ## Prior Art
 
